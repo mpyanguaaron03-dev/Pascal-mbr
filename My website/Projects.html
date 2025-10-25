@@ -1,0 +1,138 @@
+﻿<html lang="en">
+<head>
+  <title>My Projects</title>
+
+  <style>
+     body {
+      background: rgba(0, 0, 0, 0.85);
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .top-bar {
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .top-bar a:hover {
+      text-decoration: underline;
+    }
+.container {
+  display: grid;
+  margin: 60px 60px;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-box {
+   background-image: url('pascal.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top; 
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-box h3 {
+  margin-top: 0;
+  color: #0000ff;
+}
+
+.project-box p {
+  color: #fff;
+}
+.project-box a {
+  color: #fff;
+  font-weight: 600;
+}
+.project-box a:hover {
+color: 0000ff;
+}
+footer {
+background: rgba(0, 0, 0, 0.85);
+padding: 20px 0;
+color: white;
+margin-top: 40px;
+postion: fixed;
+bottom: 0;
+text-align: center;
+width: 100%;
+}
+.footer a {
+      text-decoration: underline;
+      color: blue;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .footer a:hover {
+      background: #87CEEB;
+      color: white;
+      transform: scale(1.05);
+}
+  </style>
+</head>
+<body style="background-image: url('Image 6.jpg'); background-size: cover">
+  <div class="top-bar">
+    <div class="logo">🩺 DR PASCAL 🩺</div>
+    <div class="nav-links">
+      <a href="Cover.html">Cover</a>
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+    </div>
+</div>
+  <div class="container">
+    <div class="project-box">
+      <h3>Anatomy</h3>
+      <p>The living map of the human body and blueprint.</p>
+      <a href="anatomy MCQs end-1.pdf" download>DOWNLOAD</a>
+    </div>
+    <div class="project-box">
+      <h3>Physiology</h3>
+      <p>How living systems function and interact.</p>
+      <a href="Lecture 1 Physiology -1.ppt" download>DOWNLOAD</a>
+    </div>
+    <div class="project-box">
+      <h3>Embryology</h3>
+      <p>The human development journey from first cells.</p>
+      <a href="INTRODUCTION TO EMBRYOLOGY & CELL DIVISION - Copy (2) - Copy.pdf" download>DOWNLOAD</a>
+    </div>
+    <div class="project-box">
+      <h3>Biochemistry</h3>
+      <p>Life's molecular machinery and reactions.</p>
+      <a href="Lec 1. Basic Chemistry. Chemical Bonds & Organic cmpds_MBChB, PHA, PHS.pdf" download>DOWNLOAD</a>
+    </div>
+  </div>
+<footer class="footer">
+<div class="footer">
+<h2 style="text-align: center;">Contact Me</h2>
+<p>Whatsapp: <a href="https://wa.me/qr/AHJFYLO3HDBAL1" class="footer a;">0791833952</a></p>
+<p>Email: <a href="https://pascalokiria0@gmail.com" class="footer a;">pascalokiria0@gmail.com</a></p>
+</div>
+</footer>
+</body>
+</html>

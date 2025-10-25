@@ -1,0 +1,154 @@
+<html lang="en">
+<head>
+  <title>Okiria Pascal - About Me</title>
+<style>
+    body {
+      background: rgba(0, 0, 0, 0.85);
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .top-bar {
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .top-bar a:hover {
+      text-decoration: underline;
+    }
+ .container {
+      width: 40%;
+      margin: 50px auto;
+      background: white;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .slideshow {
+      position: relative;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .slideshow img {
+      position: absolute;
+      width: 100%;
+      height: 600px;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slideshow img.active {
+      opacity: 1;
+    }
+    .text-box {
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .text-box-2 {
+      background: rgba(0, 0, 0, 0.5);
+      color: #00ff00;
+      padding: 25px;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .text-box h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      text-decoration: underline;
+      color: white;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px 40px;
+      border-radius: 30px;
+      font-size: 24px;
+      font-weight: 600;
+}
+footer {
+background: rgba(0, 0, 0, 0.85);
+padding: 20px 0;
+color: white;
+margin-top: 40px;
+postion: fixed;
+bottom: 0;
+text-align: center;
+width: 100%;
+}
+.footer a {
+      text-decoration: underline;
+      color: blue;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .footer a:hover {
+      background: #87CEEB;
+      color: white;
+      transform: scale(1.05);
+}
+  </style>
+
+</head>
+<body style="background-image: url('IMG.jpg'); background-size: cover">
+  <div class="top-bar">
+    <div class="logo">🩺 DR PASCAL 🩺</div>
+    <div class="nav-links">
+      <a href="Cover.html">Cover</a>
+      <a href="Home.html">Home</a>
+      <a href="Projects.html">Projects</a>
+    </div>
+</div>
+  <div class="container">
+    <div class="slideshow">
+      <img src="90220b29.jpg" class="active" alt="Image 1">
+      <img src="f35324bc.jpg" alt="Image 2">
+      <img src="e8743060.jpg" alt="Image 3">
+      <img src="496470aa.jpg" alt="Image 4">
+      <img src="de6a1f49.jpg" alt="Image 5">
+    </div>
+ </div>
+    <div class="text-box">
+      <h2>About Me</h2>
+<div class="text-box-2">
+<p>Hello, I am Okiria Pascal a medical student at Mbarara University of Science and Technology. I am deeply passionate about medical research and public health, with a special focus on diseases that have significantly affected our communities.</p>
+     <p>I am an active member of the Magnum research group of researchers, where I collaborate with fellow medical students and medical professionals to address pressing health challenges.</p>
+   <p>Beyond academics, I am a hardworking and determined individual who believes in using knowledge and research to build a healthier society. My goal is to continue advancing in medical research and public health practice, making a meaningful difference in the lives of people in my community and beyond.</p>
+    </div>
+</div>
+  <script>
+    const slides = document.querySelectorAll('.slideshow img');
+    let index = 0;
+
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 3000); // Change image every 3 seconds
+  </script>
+</div>
+<footer class="footer">
+<div class="footer">
+<h2 style="text-align: center;">Contact Me</h2>
+<p>Whatsapp: <a href="https://wa.me/qr/AHJFYLO3HDBAL1" class="footer a;">0791833952</a></p>
+<p>Email: <a href="https://pascalokiria0@gmail.com" class="footer a;">pascalokiria0@gmail.com</a></p>
+</div>
+</footer>
+</body>
+</html>
